@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<robot name="cane" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<link name="cane_link">
+  <inertial>
+    <origin xyz="-0.0437123628260073 -1.341515995612772e-14 -0.30585070022137784" rpy="0 0 0"/>
+    <mass value="0.24709537431597214"/>
+    <inertia ixx="0.006367" iyy="0.007437" izz="0.001083" ixy="-0.0" iyz="-0.0" ixz="-0.001883"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find sentiv_description)/meshes/cane.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="acier_inoxydable_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find sentiv_description)/meshes/cane.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+</robot>

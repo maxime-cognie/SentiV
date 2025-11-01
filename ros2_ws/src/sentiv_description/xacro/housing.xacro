@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<robot name="housing" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<link name="housing_link">
+  <inertial>
+    <origin xyz="0.12383439092230365 -0.07521012757644224 0.05967066354836013" rpy="0 0 0"/>
+    <mass value="0.9474307415984886"/>
+    <inertia ixx="0.022428" iyy="0.00988" izz="0.03062" ixy="-1.7e-05" iyz="-5e-06" ixz="-0.000468"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find sentiv_description)/meshes/housing.stl" scale="0.001 0.001 0.001"/>    
+    </geometry>
+    <material name="abs_blue"/>
+  </visual>
+  <collision>
+    <origin xyz="0.046 -0.075 0.045" rpy="0 0 0"/>
+    <geometry>
+      <box size="0.105 0.555 0.09"/>
+    </geometry>
+  </collision>
+  <collision>
+    <origin xyz="0.1885 -0.075 0.045" rpy="0 0 0"/>
+    <geometry>
+      <box size="0.18 0.4 0.09"/>
+    </geometry>
+  </collision>
+  <collision>
+    <origin xyz="0.2335 -0.075 0.11" rpy="0 0 0"/>
+    <geometry>
+      <box size="0.09 0.16 0.04"/>
+    </geometry>
+  </collision>
+</link>
+
+</robot>

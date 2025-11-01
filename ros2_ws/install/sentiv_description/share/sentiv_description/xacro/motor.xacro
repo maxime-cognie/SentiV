@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<robot name="motor" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:macro name="motor" params="side flip">
+  <link name="${side}_motor_link">
+    <inertial>
+      <origin xyz="2.9350492729910294e-05 -0.06156579117360594 -0.0009615299321580965" rpy="0 0 0"/>
+      <mass value="2.171501418486542"/>
+      <inertia ixx="0.004828" iyy="0.000841" izz="0.004851" ixy="-2e-06" iyz="4.9e-05" ixz="-0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 ${flip * pi} 0"/>
+      <geometry>
+        <mesh filename="file://$(find sentiv_description)/meshes/motor.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="opaque165158150"/>
+    </visual>
+    <collision>
+      <origin xyz="0 ${-motor_length/2} 0" rpy="${-pi/2} 0 0"/>
+      <geometry>
+        <cylinder radius="${motor_radius}" length="${motor_length}"/>/
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="${side}_motor_joint" type="fixed">
+      <parent link="base_link"/>
+      <child link="${side}_motor_link"/>
+      <origin xyz="0.0 ${(flip * -2 + 1) * 0.219} ${wheel_z_offset}" rpy="${flip * (-pi)} 0.0 0.0"/>
+  </joint>
+</xacro:macro>
+
+</robot>

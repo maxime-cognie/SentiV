@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<robot name="battery" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<link name="battery_link">
+  <inertial>
+    <origin xyz="0.09260455643888985 -0.013251866320302981 0.03653345481669404" rpy="0 0 0"/>
+    <mass value="3.1220671915953546"/>
+    <inertia ixx="0.00793" iyy="0.010035" izz="0.0148" ixy="-6.6e-05" iyz="7.3e-05" ixz="-4.6e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find sentiv_description)/meshes/battery.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="abs"/>
+  </visual>
+  <collision>
+    <origin xyz="${battery_length / 2} ${battery_y_offset} ${battery_height / 2}" rpy="0 0 0"/>
+    <geometry>
+      <box size="${battery_length} ${battery_width} ${battery_height}"/>
+    </geometry>
+  </collision>
+</link>
+
+</robot>

@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<robot name="sentiv" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="$(find sentiv_description)/urdf/materials.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/sentiv_properties.xacro" />
+
+    <xacro:include filename="$(find sentiv_description)/urdf/battery.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/camera.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/cane.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/chassis.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/gps.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/motor.xacro" />
+    <xacro:include filename="$(find sentiv_description)/urdf/wheel.xacro" />
+
+    <link name="base_footprint" />
+
+    <link name="base_link" />
+
+    <joint name="base_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="base_footprint"/>
+        <origin xyz="0.0 0.0 ${-(wheel_radius - wheel_z_offset)}" />    
+    </joint>
+
+    <joint name="chassis_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="chassis_link"/>
+        <origin xyz="0.0 0.0 0.0" />    
+    </joint>
+
+    <xacro:if value="${HOUSING}">
+        <xacro:include filename="$(find sentiv_description)/urdf/housing.xacro" />
+        <joint name="housing_joint" type="fixed">
+            <parent link="base_link"/>
+            <child link="housing_link"/>
+            <origin xyz="-0.046 0.075 0.0" />    
+        </joint>
+    </xacro:if>
+
+    <xacro:motor side="left" flip="false"/>
+    <xacro:motor side="right" flip="true"/>
+
+    <xacro:wheel side="left" />
+    <xacro:wheel side="right" />
+
+    <joint name="battery_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="battery_link"/>
+        <origin xyz="-0.046 0.0105 0.005" />
+    </joint>
+
+    <joint name="cane_joint" type="revolute">
+        <parent link="chassis_link"/>
+        <child link="cane_link"/>
+        <origin xyz="-0.423 0.0 0.013" />
+        <limit lower="${radians(-cane_max_angle)}" upper="${radians(cane_max_angle)}" effort="0.0" velocity="0.0"/>
+        <axis xyz="0.0 0.0 1.0"/>
+    </joint>
+
+    <xacro:if value="${FRONT_GPS}"> 
+        <xacro:gps side="front" >
+            <xacro:insert_block name="front_gps_origin"/>
+        </xacro:gps>
+    </xacro:if>
+
+    <xacro:if value="${BACK_GPS}"> 
+        <xacro:gps side="back" >
+            <xacro:insert_block name="back_gps_origin"/>
+        </xacro:gps>
+    </xacro:if>
+
+    <joint name="camera_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="camera_link"/>
+        <origin xyz="0.175 -0.0035 0.052" />
+    </joint>
+
+</robot>

@@ -1,0 +1,150 @@
+[0.000000] (-) TimerEvent: {}
+[0.000136] (sentiv_description) JobQueued: {'identifier': 'sentiv_description', 'dependencies': OrderedDict()}
+[0.000214] (sentiv_description) JobStarted: {'identifier': 'sentiv_description'}
+[0.004868] (sentiv_description) JobProgress: {'identifier': 'sentiv_description', 'progress': 'cmake'}
+[0.005303] (sentiv_description) Command: {'cmd': ['/usr/bin/cmake', '/home/max/workspace/SentiV/ros2_ws/src/sentiv_description', '-DCMAKE_INSTALL_PREFIX=/home/max/workspace/SentiV/ros2_ws/install/sentiv_description'], 'cwd': '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('USER', 'max'), ('LC_TIME', 'fr_FR.UTF-8'), ('SSH_AGENT_PID', '19628'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/max'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/max/workspace/SentiV'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '2387'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'max'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'max'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/max/miniconda3/bin:/home/max/miniconda3/condabin:/home/max/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/max-dell:@/tmp/.ICE-unix/2358,unix/max-dell:/tmp/.ICE-unix/2358'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/49b5b437_3222_4337_8aa2_e7541cd758fb'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HP5R92'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXj6jJdh/agent.19627'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/max/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/max/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/max/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('CONDA_PREFIX', '/home/max/miniconda3'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('GENICAM_GENTL64_PATH', ':/opt/VimbaX_2023-4/cti:/opt/VimbaX_2023-4/cti'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.049833] (sentiv_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.092115] (sentiv_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.096818] (sentiv_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099428] (-) TimerEvent: {}
+[0.172318] (sentiv_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.177822] (sentiv_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.178120] (sentiv_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.178540] (sentiv_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.181808] (sentiv_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199619] (-) TimerEvent: {}
+[0.267860] (sentiv_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.272587] (sentiv_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.272718] (sentiv_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.272943] (sentiv_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.274202] (sentiv_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299770] (-) TimerEvent: {}
+[0.400113] (-) TimerEvent: {}
+[0.500648] (-) TimerEvent: {}
+[0.502133] (sentiv_description) StdoutLine: {'line': b'-- Found Python3: /home/max/miniconda3/bin/python3 (found version "3.13.2") found components: Interpreter \n'}
+[0.561595] (sentiv_description) StdoutLine: {'line': b'-- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)\n'}
+[0.562125] (sentiv_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[0.588387] (sentiv_description) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[0.588847] (sentiv_description) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[0.600800] (-) TimerEvent: {}
+[0.603948] (sentiv_description) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.606414] (sentiv_description) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.610660] (sentiv_description) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.616895] (sentiv_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.623547] (sentiv_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.645870] (sentiv_description) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.647130] (sentiv_description) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.659802] (sentiv_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.697425] (sentiv_description) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.699715] (sentiv_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.700862] (-) TimerEvent: {}
+[0.709725] (sentiv_description) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.711631] (sentiv_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.716929] (sentiv_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.723310] (sentiv_description) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.727213] (sentiv_description) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.784153] (sentiv_description) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.784333] (sentiv_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.800995] (-) TimerEvent: {}
+[0.868698] (sentiv_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.869532] (sentiv_description) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.901181] (-) TimerEvent: {}
+[0.908385] (sentiv_description) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[0.909281] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[0.918767] (sentiv_description) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.001342] (sentiv_description) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[1.001569] (-) TimerEvent: {}
+[1.062796] (sentiv_description) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[1.079163] (sentiv_description) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[1.093378] (sentiv_description) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[1.101674] (sentiv_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[1.101857] (-) TimerEvent: {}
+[1.104320] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.107786] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[1.108586] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[1.108884] (sentiv_description) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[1.112347] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[1.121461] (sentiv_description) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[1.146957] (sentiv_description) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[1.152534] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[1.158874] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[1.161906] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[1.162223] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[1.164709] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[1.164993] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[1.167334] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[1.167495] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[1.170015] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[1.170223] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[1.172583] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[1.172851] (sentiv_description) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[1.175156] (sentiv_description) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[1.202031] (-) TimerEvent: {}
+[1.232157] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.233306] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[1.233585] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[1.243629] (sentiv_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[1.250167] (sentiv_description) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[1.253032] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[1.263472] (sentiv_description) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[1.293249] (sentiv_description) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[1.298394] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[1.302213] (-) TimerEvent: {}
+[1.307414] (sentiv_description) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[1.347871] (sentiv_description) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[1.351001] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.351767] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[1.365699] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.369375] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[1.378366] (sentiv_description) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[1.402339] (-) TimerEvent: {}
+[1.414612] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.417130] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[1.417683] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[1.418019] (sentiv_description) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[1.418973] (sentiv_description) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[1.420403] (sentiv_description) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[1.427638] (sentiv_description) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[1.427957] (sentiv_description) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[1.429211] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[1.429460] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[1.429595] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.431290] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[1.431543] (sentiv_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[1.494583] (sentiv_description) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[1.501439] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[1.502417] (-) TimerEvent: {}
+[1.511068] (sentiv_description) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[1.549531] (sentiv_description) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[1.557126] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[1.570478] (sentiv_description) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[1.602600] (-) TimerEvent: {}
+[1.619342] (sentiv_description) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[1.620158] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[1.620910] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.621470] (sentiv_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.625542] (sentiv_description) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[1.625851] (sentiv_description) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[1.637839] (sentiv_description) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[1.702764] (-) TimerEvent: {}
+[1.711332] (sentiv_description) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.712991] (sentiv_description) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[1.713084] (sentiv_description) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[1.713150] (sentiv_description) StderrLine: {'line': b"ModuleNotFoundError: No module named 'catkin_pkg'\n"}
+[1.716268] (sentiv_description) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.716597] (sentiv_description) StderrLine: {'line': b'  execute_process(/home/max/miniconda3/bin/python3\n'}
+[1.716755] (sentiv_description) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.716893] (sentiv_description) StderrLine: {'line': b'  /home/max/workspace/SentiV/ros2_ws/src/sentiv_description/package.xml\n'}
+[1.717028] (sentiv_description) StderrLine: {'line': b'  /home/max/workspace/SentiV/ros2_ws/build/sentiv_description/ament_cmake_core/package.cmake)\n'}
+[1.717124] (sentiv_description) StderrLine: {'line': b'  returned error code 1\n'}
+[1.717161] (sentiv_description) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.717196] (sentiv_description) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.717226] (sentiv_description) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)\n'}
+[1.717256] (sentiv_description) StderrLine: {'line': b'  CMakeLists.txt:15 (ament_package)\n'}
+[1.717286] (sentiv_description) StderrLine: {'line': b'\n'}
+[1.717316] (sentiv_description) StderrLine: {'line': b'\x1b[0m\n'}
+[1.717345] (sentiv_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.717381] (sentiv_description) StdoutLine: {'line': b'See also "/home/max/workspace/SentiV/ros2_ws/build/sentiv_description/CMakeFiles/CMakeOutput.log".\n'}
+[1.726142] (sentiv_description) CommandEnded: {'returncode': 1}
+[1.745873] (sentiv_description) JobEnded: {'identifier': 'sentiv_description', 'rc': 1}
+[1.746574] (-) EventReactorShutdown: {}

@@ -1,0 +1,43 @@
+[0.009s] Invoking command in '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/max/workspace/SentiV/ros2_ws/build/sentiv_description -- -j16 -l16
+[0.042s] Invoked command in '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/max/workspace/SentiV/ros2_ws/build/sentiv_description -- -j16 -l16
+[0.050s] Invoking command in '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/max/workspace/SentiV/ros2_ws/build/sentiv_description
+[0.056s] -- Install configuration: ""
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/launch
+[0.056s] -- Installing: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/launch/displayV2.launch.py
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/wheel.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/battery.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/gps.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/housing.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/camera.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/cane.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/chassis.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/meshes/motor.stl
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/wheel.xacro
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/battery.xacro
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/sentiv.xacro
+[0.056s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/materials.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/sentiv_properties.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/housing.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/cane.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/chassis.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/gps.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/motor.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/xacro/camera.xacro
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/ament_index/resource_index/package_run_dependencies/sentiv_description
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/ament_index/resource_index/parent_prefix_path/sentiv_description
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/environment/ament_prefix_path.sh
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/environment/ament_prefix_path.dsv
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/environment/path.sh
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/environment/path.dsv
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/local_setup.bash
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/local_setup.sh
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/local_setup.zsh
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/local_setup.dsv
+[0.057s] -- Installing: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/package.dsv
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/ament_index/resource_index/packages/sentiv_description
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/cmake/sentiv_descriptionConfig.cmake
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/cmake/sentiv_descriptionConfig-version.cmake
+[0.057s] -- Up-to-date: /home/max/workspace/SentiV/ros2_ws/install/sentiv_description/share/sentiv_description/package.xml
+[0.058s] Invoked command in '/home/max/workspace/SentiV/ros2_ws/build/sentiv_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/max/workspace/SentiV/ros2_ws/build/sentiv_description

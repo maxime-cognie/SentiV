@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<robot name="sentiv" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+<material name="silver_default">
+  <color rgba="0.700 0.700 0.700 1.000"/>
+</material>
+<material name="opaque165158150">
+  <color rgba="0.6470588235294118 0.6196078431372549 0.5882352941176471 1.0"/>
+</material>
+<material name="abs_blue">
+  <color rgba="0.0 0.3333333333333333 1.0 1.0"/>
+</material>
+<material name="black">
+  <color rgba="0.1607843137254901 0.1607843137254901 0.1607843137254901 1.0"/>
+</material>
+<material name="aluminium_satin">
+  <color rgba="0.9607843137254902 0.9607843137254902 0.9647058823529412 1.0"/>
+</material>
+<material name="acier_inoxydable_satin">
+  <color rgba="0.796078431372549 0.796078431372549 0.796078431372549 1.0"/>
+</material>
+<material name="verre_transparent">
+  <color rgba="1.0 1.0 1.0 1.0"/>
+</material>
+<material name="abs">
+  <color rgba="0.4627450980392157 0.6196078431372549 0.9333333333333333 1.0"/>
+</material>
+
+</robot>

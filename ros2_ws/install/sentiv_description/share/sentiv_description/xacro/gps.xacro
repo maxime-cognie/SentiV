@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<robot name="gps" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:macro name="gps" params="side *origin">
+  <link name="${side}_gps_link">
+    <inertial>
+      <origin xyz="-3.7818281461606656e-05 -6.961038330188089e-09 0.010256246222795397" rpy="0 0 0"/>
+      <mass value="0.113754876941488"/>
+      <inertia ixx="3.5e-05" iyy="3.3e-05" izz="5.9e-05" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find sentiv_description)/meshes/gps.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.062 0.083 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="${side}_gps_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="${side}_gps_link"/>
+    <xacro:insert_block name="origin"/>
+  </joint>
+</xacro:macro>
+
+</robot>

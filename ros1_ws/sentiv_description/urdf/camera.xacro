@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<robot name="camera" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<link name="camera_link">
+  <inertial>
+    <origin xyz="0.0053882370350300255 0.0031237448981345423 -0.0010946102994340552" rpy="0 0 0"/>
+    <mass value="0.16269149362104993"/>
+    <inertia ixx="3.3e-05" iyy="9.4e-05" izz="9e-05" ixy="-2e-06" iyz="0.0" ixz="-3e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 ${pi/2} 0"/>
+    <geometry>
+      <mesh filename="file://$(find sentiv_description)/meshes/camera.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="verre_transparent"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0.0035 -0.0033" rpy="0 0 0"/>
+    <geometry>
+      <cylinder radius="0.022" length="0.082"/>
+    </geometry>
+  </collision>
+</link>
+
+</robot>
